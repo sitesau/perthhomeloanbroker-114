@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1073,
+  "structure": "umbrella",
+  "slug": "perthhomeloanbroker-114",
+  "project": "home-loan-brokers-perth-fees-explained-c6075d6203ffa3aab84367e8",
+  "parent_t1_ref": "perthhomeloanbroker-156",
+  "node_role": "feeder",
+  "money_target": "perthhomeloanbroker.com.au",
+  "primary_kw": "home loan brokers perth fees explained",
+  "intended_url": "https://sites-e470-2.web.app/home-loan-brokers-perth-fees-explained-c6075d6203ffa3aab84367e8/",
+  "tier": "T2",
+  "writeback_nonce": "8f8b1e2f64a1429d",
+  "links": [
+    {
+      "target_url": "http://home-loan-brokers-perth-eligibility-8b38f2405ff886e303efd8b935f.s3-website-ap-southeast-2.amazonaws.com/index.html",
+      "anchor": "this home loan brokers perth eligibility resource",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
